@@ -1,4 +1,5 @@
-1. clone the github repo
+0. clone the github repo
+0. test
 In `/home/vagrant/src` run:
 
 `git clone https://github.com/sil-student-projects/realtimelexicon.git`

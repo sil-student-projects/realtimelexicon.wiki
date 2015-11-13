@@ -46,5 +46,5 @@ Append the following to the file:
 
 `127.0.0.1    realtimelexicon.local`
 
-## test
+## Test
 Go to `http://realtimelexicon.local/`

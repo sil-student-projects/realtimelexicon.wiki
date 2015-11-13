@@ -3,12 +3,12 @@ In `/home/vagrant/src` run:
 
 `git clone https://github.com/sil-student-projects/realtimelexicon.git`
 
-1. create a symbolic link to your local repo
+2. create a symbolic link to your local repo
 In `/var/www/virtual` run:
 
 `sudo ln -s /home/vagrant/src/realtimelexicon realtimelexicon_local`
 
-1. create a virtual host file
+3. create a virtual host file
 Create a new file:
 
 `sudo nano /etc/apache2/sites-available/realtimelexicon_local.conf` 

@@ -4,6 +4,8 @@ In `/home/vagrant/src` run:
 
 `git clone https://github.com/sil-student-projects/realtimelexicon.git`
 
+***
+
 ## Create a symbolic link to your local repo
 In `/var/www/virtual` run:
 

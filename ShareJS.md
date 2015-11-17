@@ -4,7 +4,7 @@
 
 [ShareJS talk](https://devchat.tv/js-jabber/142-jsj-sharejs-with-joseph-gentle) (transcripts available)
 
-[ShareJS with React example](https://gist.github.com/josephg/7a2bcc134c9aea500630)
+[ShareJS with React example](https://github.com/share/ShareJS/blob/master/examples/public/react.html)
 
 [ShareJS gitter chat room](https://gitter.im/share/ShareJS)
 

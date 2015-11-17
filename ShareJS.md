@@ -7,3 +7,5 @@
 [ShareJS with React example](https://gist.github.com/josephg/7a2bcc134c9aea500630)
 
 [ShareJS gitter chat room](https://gitter.im/share/ShareJS)
+
+[npm](https://www.npmjs.com/)

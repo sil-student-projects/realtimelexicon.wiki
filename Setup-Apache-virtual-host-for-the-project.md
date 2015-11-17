@@ -16,7 +16,7 @@ Create a new file:
 
 Add the following content:
 ```
-<Virtualhost *:80>
+<VirtualHost *:80>
     ServerName realtimelexicon.local
     ServerAdmin admin@realtimelexicon.org
 
